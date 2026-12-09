@@ -1,3 +1,7 @@
+Team course project (HCAI), built by five students. This is my copy of the team deliverable.
+
+My part: the LLM application and AI side (prompt design for text simplification, summarization and term explanation), and the documentation.
+
 # Inclusive Reading Assistant
 
 An AI-powered academic reading assistant designed to help university students understand complex English academic texts through three user-controlled features: **Simplify, Summarize, and Explain**.
@@ -73,10 +77,10 @@ The current implementation includes a FastAPI backend connected to Google's Gemi
 
 ## 4. Backend and frontend structure
 
-The current Milestone 4 implementation is in `Week 6,7/Backend` and `Week 6,7/Frontend`:
+The current Milestone 4 implementation is in `Week 6,7_The_Final_Project/Backend` and `Week 6,7_The_Final_Project/Frontend`:
 
 ```text
-Week 6,7/
+Week 6,7_The_Final_Project/
 ├── Backend/
 │   ├── main.py
 │   ├── requirements.txt
@@ -91,7 +95,7 @@ Week 6,7/
 
 - `main.py`: Defines the FastAPI application, API endpoints, request validation, and Gemini integration.
 - `requirements.txt`: Contains the backend runtime dependencies.
-- `Week 6,7/evaluation/`: Contains historical dataset preparation, evaluation scripts and results.
+- `Week 6,7_The_Final_Project/evaluation/`: Contains historical dataset preparation, evaluation scripts and results.
 
 ## 5. Getting Started
 
@@ -104,14 +108,14 @@ Week 6,7/
 ### Step 1: Clone the Repository
 
 ```bash
-git clone https://github.com/Nesma-h/HCAI-Project.git
-cd HCAI-Project
+git clone https://github.com/Malak-A7med/Inclusive_Reading_Assistant.git
+cd Inclusive_Reading_Assistant
 ```
 
 ### Step 2: Navigate to the current Backend
 
 ```bash
-cd "Week 6,7/Backend"
+cd "Week 6,7_The_Final_Project/Backend"
 ```
 
 ### Step 3: Create a Virtual Environment
@@ -152,13 +156,13 @@ The API will be available locally at:
 In a second terminal at the repository root, start a static server from the frontend folder:
 
 ```bash
-cd "Week 6,7/Frontend"
+cd "Week 6,7_The_Final_Project/Frontend"
 python -m http.server 5500 --bind 127.0.0.1
 ```
 
 Then open `http://127.0.0.1:5500` in your browser. Keep the backend running in the first terminal.
 
-For a live connectivity smoke check, use a terminal in `Week 6,7/Backend` and run `python scripts/live_smoke.py http://127.0.0.1:8000`. This checks the API response contract. Score the returned text against the checked-in Week 6–7 Test Set for meaning, qualifiers and factual accuracy.
+For a live connectivity smoke check, use a terminal in `Week 6,7_The_Final_Project/Backend` and run `python scripts/live_smoke.py http://127.0.0.1:8000`. This checks the API response contract. Score the returned text against the checked-in Week 6–7 Test Set for meaning, qualifiers and factual accuracy.
 
 ### Team checkpoint evidence
 
@@ -166,9 +170,9 @@ For a live connectivity smoke check, use a terminal in `Week 6,7/Backend` and ru
 - **UI screenshot:** The screenshot below shows the reading workspace with the Preferences drawer open. It documents the interface only; it does not show a live AI/model response.
 - **Live result screenshot:** The second screenshot below was uploaded by Nesma and shows the app with a simplified version of the sample text produced by the AI, next to the original text, with the control buttons (Show original, Undo, Restore original, Simpler, Closer to original, Shorter summary, Not what I wanted). A follow-up refinement request is shown still processing ("Processing Refined result with Gemini... Please wait"), so a finished refined result is not shown.
 
-![Inclusive Reading Assistant UI with the Preferences drawer open](docs/Screenshot%202026-11-29%20195932.png)
+![Inclusive Reading Assistant UI with the Preferences drawer open](Week%208,%209/docs/Screenshot%202026-11-29%20195932.png)
 
-![Inclusive Reading Assistant showing an AI-simplified result with user control buttons; a refinement request is still processing](docs/checkpoint_principle.png)
+![Inclusive Reading Assistant showing an AI-simplified result with user control buttons; a refinement request is still processing](Week%208,%209/docs/checkpoint_principle.png)
 
 ## 6. API Documentation and Endpoints
 
@@ -210,20 +214,20 @@ The backend validates incoming requests:
 
 The text simplification feature was evaluated using the **WikiLarge Test Split** dataset.
 
-A pilot evaluation was conducted using 30 randomly selected examples.
+Two runs were made: an initial pilot on 30 randomly selected examples, and a larger run on 200 examples.
 
 | Evaluation Item | Result |
 |---|---|
 | Dataset | WikiLarge Test Split |
 | Model | Gemini 3.5 Flash Lite |
-| Evaluated Examples | 30 |
-| SARI Score | **34.81** |
+| Pilot run | 30 examples, SARI **34.81** |
+| Main run | 200 examples, SARI **37.27** |
 
 SARI is an evaluation metric commonly used for text simplification. It measures the quality of operations such as adding, deleting, and keeping words compared with reference simplifications.
 
-**Evaluation Note:** This is an initial pilot evaluation, not a comprehensive assessment. Since WikiLarge mainly contains general Wikipedia text, further evaluation on academic passages and manual assessment of readability and meaning preservation are needed.
+**Evaluation Note:** Even the larger run is a limited automatic evaluation, not a comprehensive assessment. Since WikiLarge mainly contains general Wikipedia text, further evaluation on academic passages and manual assessment of readability and meaning preservation are needed.
 
-Evaluation scripts and generated results are available in `Week 6,7/evaluation/`.
+Evaluation scripts and generated results are available in `Week 6,7_The_Final_Project/evaluation/`.
 
 ## 8. Implementation Status
 
@@ -236,7 +240,7 @@ Evaluation scripts and generated results are available in `Week 6,7/evaluation/`
 | Request validation | Implemented and tested |
 | Gemini integration | Implemented |
 | WikiLarge pilot evaluation | Completed |
-| Frontend interface | Implemented in `Week 6,7/Frontend` |
+| Frontend interface | Implemented in `Week 6,7_The_Final_Project/Frontend` |
 | Frontend-backend integration | Local HTTP connection, error handling and simulated-provider user control verified |
 | Milestone 4 live model quality | Completed 06 Dec 2026: all 40 Week 6-7 cases run with a live Gemini key, 33 pass, 4 partial, 3 fail. The failures and partials are recorded as observed, with the five worst listed, in the Milestone 4 Test Results workbook |
 
@@ -260,7 +264,11 @@ Watch the backend demonstration video, showcasing the API endpoints and their re
 
 ## 11. Repository
 
-GitHub Repository:
+This copy of the project:
+
+https://github.com/Malak-A7med/Inclusive_Reading_Assistant
+
+Team repository:
 
 https://github.com/Nesma-h/HCAI-Project
 
