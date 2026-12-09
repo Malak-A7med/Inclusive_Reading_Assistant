@@ -258,18 +258,7 @@ Watch the backend demonstration video, showcasing the API endpoints and their re
 
 [Watch the Backend Demo on Google Drive](https://drive.google.com/drive/folders/1PrXm_n6Lh8fk0Nygxikit38mTvwqyHli?usp=sharing)
 
-## 11. Repository
-
-This copy of the project:
-
-https://github.com/Malak-A7med/Inclusive_Reading_Assistant
-
-Team repository:
-
-https://github.com/Nesma-h/HCAI-Project
-
 ---
 
 **Inclusive Reading Assistant**  
 Human-AI Interaction Project  
-Faculty of Computers and Artificial Intelligence – Benha University
