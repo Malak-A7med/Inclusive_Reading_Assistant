@@ -1,7 +1,3 @@
-Team course project (HCAI), built by five students. This is my copy of the team deliverable.
-
-My part: the LLM application and AI side (prompt design for text simplification, summarization and term explanation), and the documentation.
-
 # Inclusive Reading Assistant
 
 An AI-powered academic reading assistant designed to help university students understand complex English academic texts through three user-controlled features: **Simplify, Summarize, and Explain**.
