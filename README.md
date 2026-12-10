@@ -2,7 +2,8 @@
 
 An AI-powered academic reading assistant designed to help university students understand complex English academic texts through three user-controlled features: **Simplify, Summarize, and Explain**.
 
-The project focuses on improving text accessibility while preserving the user's control over AI-generated transformations (Human-AI Interaction Project).
+The project focuses on improving text accessibility while preserving the user's control 
+over AI-generated transformations (Human-AI Interaction Project).
 
 ## 1. Project Overview
 
